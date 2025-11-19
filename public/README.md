@@ -2,36 +2,32 @@
 
 This directory contains static assets that are served directly.
 
-## Required Icons
+## Icons (Installed)
 
-Please add the following icon files to this directory:
+The following icon files are already in place:
 
 ### Favicon
-- `favicon.ico` - 32x32 or 16x16 favicon
+- ✅ `favicon.ico` - Multi-size favicon (16x16, 32x32)
+- ✅ `favicon-16x16.png` - 16x16px favicon
+- ✅ `favicon-32x32.png` - 32x32px favicon
 
 ### Web App Icons
-- `icon-192.png` - 192x192px PNG icon (for Android/Web)
-- `icon-512.png` - 512x512px PNG icon (for Android/Web)
+- ✅ `icon-192.png` - 192x192px PNG icon (for Android/Web)
+- ✅ `icon-512.png` - 512x512px PNG icon (for Android/Web)
 
 ### Apple Touch Icon
-- `apple-icon.png` - 180x180px PNG icon (for iOS devices)
+- ✅ `apple-icon.png` - 180x180px PNG icon (for iOS devices)
 
-## How to Generate Icons
+## Other Files
 
-You can use tools like:
-- [Favicon.io](https://favicon.io/) - Generate from text, image or emoji
-- [RealFaviconGenerator](https://realfavicongenerator.net/) - Comprehensive favicon generator
-- [Figma](https://www.figma.com/) - Design custom icons
+- `humans.txt` - Credits and technology information
+- `.well-known/security.txt` - Security contact information
 
-## Image Guidelines
+## Additional Assets
 
-- Use PNG format for transparency
-- Keep file sizes optimized (use tools like TinyPNG)
-- Ensure icons are visible on both light and dark backgrounds
-- Follow your brand guidelines
-
-## Other Assets
-
-You can also add:
-- `og-image.png` - Open Graph image (1200x630px) - currently auto-generated
+You can add:
 - Images, videos, fonts, and other static files
+- Custom OG images (currently auto-generated at `/opengraph-image.png`)
+- Any other public assets
+
+All icons are properly configured in the app manifest and layout metadata.

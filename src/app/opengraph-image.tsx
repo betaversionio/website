@@ -1,4 +1,6 @@
 import { ImageResponse } from 'next/og';
+import { readFile } from 'fs/promises';
+import { join } from 'path';
 
 export const runtime = 'edge';
 export const alt = 'BetaVersion.io';
@@ -9,32 +11,39 @@ export const size = {
 export const contentType = 'image/png';
 
 export default async function Image() {
+  // Load the icon
+  const iconData = await readFile(join(process.cwd(), 'public', 'icon-192.png'));
+  const iconBase64 = `data:image/png;base64,${iconData.toString('base64')}`;
+
   return new ImageResponse(
     (
       <div
         style={{
-          fontSize: 128,
-          background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+          background: '#000000',
           width: '100%',
           height: '100%',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          color: 'white',
           fontFamily: 'system-ui',
         }}
       >
         <div
           style={{
             display: 'flex',
-            flexDirection: 'column',
             alignItems: 'center',
-            gap: '20px',
+            gap: '40px',
           }}
         >
-          <div style={{ fontWeight: 'bold' }}>BetaVersion.io</div>
-          <div style={{ fontSize: 48, opacity: 0.9 }}>
-            Enterprise-Grade Next.js Application
+          <img src={iconBase64} width="160" height="160" alt="Logo" />
+          <div
+            style={{
+              fontSize: 96,
+              fontWeight: 'bold',
+              color: '#ffffff',
+            }}
+          >
+            BetaVersion.io
           </div>
         </div>
       </div>

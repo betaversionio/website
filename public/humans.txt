@@ -4,7 +4,7 @@
 # TEAM
 
     Developer: Your Team
-    Contact: hello@betaversion.io
+    Contact: contact@betaversion.io
     Location: Your Location
 
 # THANKS
