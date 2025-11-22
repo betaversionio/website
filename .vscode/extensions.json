@@ -12,7 +12,9 @@
     "yoavbls.pretty-ts-errors",
     "formulahendry.auto-rename-tag",
     "naumovs.color-highlight",
-    "streetsidesoftware.code-spell-checker"
+    "streetsidesoftware.code-spell-checker",
+    "wix.vscode-import-cost",
+    "Gruntfuggly.todo-tree"
   ],
   "unwantedRecommendations": []
 }

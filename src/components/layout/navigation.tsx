@@ -1,12 +1,12 @@
 'use client';
 
-import { Button } from '@/components/ui/button';
+import { Logo } from '@/components/layout/logo';
 import { ThemeToggle } from '@/components/layout/theme-toggle';
-import Link from 'next/link';
-import Image from 'next/image';
-import { Menu, X } from 'lucide-react';
-import { useState } from 'react';
+import { Button } from '@/components/ui/button';
 import { mainNav } from '@/config/navigation';
+import { Menu, X } from 'lucide-react';
+import Link from 'next/link';
+import { useState } from 'react';
 
 export function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -16,13 +16,7 @@ export function Navigation() {
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 md:px-8">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
-          <Image
-            src="/icon-192.png"
-            alt="BetaVersion.io Logo"
-            width={32}
-            height={32}
-            className="h-8 w-8"
-          />
+          <Logo className="h-12 w-12 text-foreground" />
           <span className="text-lg font-bold">BetaVersion.io</span>
         </Link>
 

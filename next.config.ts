@@ -1,8 +1,13 @@
 import type { NextConfig } from "next";
+import path from "path";
 
 const nextConfig: NextConfig = {
   // Enable React strict mode for better development experience
   reactStrictMode: true,
+  // Set turbopack root to fix workspace resolution
+  turbopack: {
+    root: path.resolve(__dirname),
+  },
   // Optimize images
   images: {
     formats: ['image/avif', 'image/webp'],

@@ -120,5 +120,44 @@
     "editorBracketHighlight.foreground4": "#ffa500",
     "editorBracketHighlight.foreground5": "#98fb98",
     "editorBracketHighlight.foreground6": "#ff6347"
-  }
+  },
+
+  // Error Lens
+  "errorLens.enabledDiagnosticLevels": ["error", "warning"],
+  "errorLens.excludeBySource": ["cSpell"],
+  "errorLens.gutterIconsEnabled": true,
+  "errorLens.messageBackgroundMode": "message",
+
+  // Code Spell Checker
+  "cSpell.words": [
+    "nextjs",
+    "tailwindcss",
+    "shadcn",
+    "lucide",
+    "pnpm",
+    "clsx",
+    "cva",
+    "tanstack",
+    "zustand",
+    "framer"
+  ],
+  "cSpell.ignorePaths": ["node_modules", ".next", "pnpm-lock.yaml", "package.json"],
+
+  // Emmet for JSX
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+
+  // Auto-close tags
+  "typescript.autoClosingTags": true,
+  "javascript.autoClosingTags": true,
+
+  // Better IntelliSense
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+
+  // Problems panel
+  "problems.decorations.enabled": true
 }
